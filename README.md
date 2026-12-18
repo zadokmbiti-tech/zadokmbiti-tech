@@ -21,7 +21,7 @@
 
 - 💼 **Former intern at Konza Technopolis Development Authority (KoTDA)**, Nairobi — Kenya's Silicon Savannah
 
-- 🏗️ I'm currently building **[Drumvale Welfare](https://drumvale-welfare.onrender.com)** — a full-stack community chama management platform (FastAPI + PostgreSQL + Render)
+- 🏗️ I'm building and maintaining  **[Drumvale Welfare](https://drumvale-welfare.com)** — a full-stack community chama management platform (FastAPI + PostgreSQL)
 
 - 🤝 Looking to collaborate on **web apps, backend systems, civic tech, and community-driven projects**
 
@@ -30,17 +30,17 @@
 - 📫 How to reach me:
   - 💼 LinkedIn: [Zadok Mutethia](https://www.linkedin.com/in/zadok-mutethia)
   - 🐙 GitHub: [@zadokmbiti-tech](https://github.com/zadokmbiti-tech)
-
+- portfolio [@zaddyempire].(https://zaddyempire.co.ke)
 ---
 
 ### 📌 Pinned Projects
 
 | Project | Description |
 |---|---|
-| 🏘️ [Drumvale Welfare App](https://drumvale-welfare.onrender.com) | Full-stack chama management system — contributions, loans, meetings, events & RBAC |
-| 🧺 Laundry Management System | Django + Python app with M-Pesa (Daraja API) integration |
+| 🏘️ [Drumvale Welfare App](https://drumvale-welfare.com) | Full-stack chama management system — contributions, loans, meetings, events & RBAC |
+| 🧺 Laundry Management System (https://freshwashlaundrysystem.vercel.app). | Django + Python app with M-Pesa (Daraja API) integration |
 | 🛒 E-Commerce Platform | Full-featured online store built with Django |
-| 🗂️ Business Directory Website | PHP + MySQL local business listings site |
+| 🗂️ Business Directory Website (https://zaddybusinessdirectory.site.je). | PHP + MySQL local business listings site |
 
 ---
 
