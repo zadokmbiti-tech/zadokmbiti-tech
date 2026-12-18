@@ -17,9 +17,9 @@
 
 ---
 
-- 🎓 **Final-year BSc ICT Management student** at Maseno University (graduating November 2026)
+- 🎓 **BSc ICT Management Graduate** from Maseno University graduated November 2026 with Second Class Honors Upper Division)
 
-- 💼 **Former intern at Konza Technopolis Development Authority (KoTDA)**, Nairobi — Kenya's Silicon Savannah
+- 💼 **Former attachee at Konza Technopolis Development Authority (KoTDA) - Cloud Computing and Network Engineering**, Nairobi — Kenya's Silicon Savannah
 
 - 🏗️ I'm building and maintaining  **[Drumvale Welfare](https://drumvale-welfare.com)** — a full-stack community chama management platform (FastAPI + PostgreSQL)
 
@@ -30,7 +30,7 @@
 - 📫 How to reach me:
   - 💼 LinkedIn: [Zadok Mutethia](https://www.linkedin.com/in/zadok-mutethia)
   - 🐙 GitHub: [@zadokmbiti-tech](https://github.com/zadokmbiti-tech)
-- portfolio [@zaddyempire].(https://zaddyempire.co.ke)
+  - portfolio: [@zaddyempire](https://zaddyempire.co.ke)
 ---
 
 ### 📌 Pinned Projects
